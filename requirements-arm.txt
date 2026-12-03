@@ -1,0 +1,5 @@
+# Python 3.12. LeRobot's Feetech extra includes pyserial and the servo SDK.
+lerobot[feetech] @ git+https://github.com/huggingface/lerobot.git@297774fca4e3ad0aa34e7425fbf937111637e77b
+numpy>=2.0,<2.3
+opencv-python-headless>=4.9,<4.14
+scipy>=1.13,<2

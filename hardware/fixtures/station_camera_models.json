@@ -1,0 +1,77 @@
+{
+  "description": "Differential two-view fit for the December 1 near cup. Camera axes are right, down and forward. Radius and center are in the base frame. The alternate fit measures model sensitivity.",
+  "image_size_px": [
+    640,
+    480
+  ],
+  "principal_point_px": [
+    320,
+    240
+  ],
+  "models": {
+    "foot_distortion": {
+      "gripper_from_camera_rotation": [
+        [
+          -0.0891184854,
+          0.7925415877,
+          -0.6032713585
+        ],
+        [
+          0.9912861789,
+          0.129563905,
+          0.0237748775
+        ],
+        [
+          0.0970047264,
+          -0.5958957358,
+          -0.7971818933
+        ]
+      ],
+      "camera_in_gripper_m": [
+        0.079832342,
+        0.0112136068,
+        -0.0529413757
+      ],
+      "focal_px": 775.5839256627304,
+      "k1": -0.19702969714759752,
+      "reference_center_m": [
+        0.111,
+        -0.4046,
+        0.1513
+      ],
+      "rim_radius_m": 0.05032611571722739
+    },
+    "archived_pinhole": {
+      "gripper_from_camera_rotation": [
+        [
+          -0.1277254492,
+          0.7691645406,
+          -0.6261571079
+        ],
+        [
+          0.9906568016,
+          0.1293699399,
+          -0.0431608483
+        ],
+        [
+          0.0478080782,
+          -0.6258194873,
+          -0.7785017489
+        ]
+      ],
+      "camera_in_gripper_m": [
+        0.1029931985,
+        0.0223772078,
+        -0.0301558965
+      ],
+      "focal_px": 927.0646075508088,
+      "k1": 0.0,
+      "reference_center_m": [
+        0.1042,
+        -0.4247,
+        0.123
+      ],
+      "rim_radius_m": 0.05
+    }
+  }
+}

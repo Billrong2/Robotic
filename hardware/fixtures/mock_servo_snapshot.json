@@ -1,0 +1,114 @@
+{
+  "port": "TEST_PORT",
+  "usb_serial": "TEST_SERIAL",
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": 0,
+      "range_min": 500,
+      "range_max": 3500
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": 0,
+      "range_min": 500,
+      "range_max": 3500
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": 0,
+      "range_min": 500,
+      "range_max": 3500
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": 0,
+      "range_min": 500,
+      "range_max": 3500
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 0,
+      "range_min": 500,
+      "range_max": 3500
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": 0,
+      "range_min": 500,
+      "range_max": 3500
+    }
+  },
+  "registers": {
+    "Present_Position": {
+      "shoulder_pan": 2048,
+      "shoulder_lift": 2048,
+      "elbow_flex": 2048,
+      "wrist_flex": 2048,
+      "wrist_roll": 2048,
+      "gripper": 2048
+    },
+    "Goal_Position": {
+      "shoulder_pan": 2048,
+      "shoulder_lift": 2048,
+      "elbow_flex": 2048,
+      "wrist_flex": 2048,
+      "wrist_roll": 2048,
+      "gripper": 2048
+    },
+    "Goal_Velocity": {
+      "shoulder_pan": 100,
+      "shoulder_lift": 100,
+      "elbow_flex": 100,
+      "wrist_flex": 100,
+      "wrist_roll": 100,
+      "gripper": 100
+    },
+    "Torque_Enable": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    },
+    "Operating_Mode": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    },
+    "Status": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    },
+    "Present_Temperature": {
+      "shoulder_pan": 25,
+      "shoulder_lift": 25,
+      "elbow_flex": 25,
+      "wrist_flex": 25,
+      "wrist_roll": 25,
+      "gripper": 25
+    },
+    "Present_Load": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    }
+  }
+}

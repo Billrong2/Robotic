@@ -1,0 +1,202 @@
+{
+  "name": "SO-101 Group 9, near red cup",
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": -1904,
+      "range_min": 766,
+      "range_max": 3234
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": -1081,
+      "range_min": 906,
+      "range_max": 3244
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": 1570,
+      "range_min": 1119,
+      "range_max": 3086
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": 1016,
+      "range_min": 807,
+      "range_max": 3256
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 1528,
+      "range_min": 0,
+      "range_max": 4095
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": 1896,
+      "range_min": 2024,
+      "range_max": 3442
+    }
+  },
+  "mapping": {
+    "sign": {
+      "shoulder_pan": 1,
+      "shoulder_lift": 1,
+      "elbow_flex": 1,
+      "wrist_flex": 1,
+      "wrist_roll": 1
+    },
+    "offset_deg": {
+      "shoulder_pan": 0.0,
+      "shoulder_lift": 0.0,
+      "elbow_flex": 0.0,
+      "wrist_flex": 0.0,
+      "wrist_roll": 0.0
+    }
+  },
+  "joints": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "camera": {
+    "index": 0,
+    "width": 640,
+    "height": 480,
+    "color": "orange"
+  },
+  "grip_closed_raw": 2409,
+  "pickup_xy_m": [
+    0.08422013389796268,
+    -0.22883897232691458
+  ],
+  "references": {
+    "search": {
+      "pixel": [
+        230.0,
+        377.0
+      ],
+      "radius_px": 110.0,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "jacobian": [
+        [
+          -1100.0,
+          -4233.333333333334
+        ],
+        [
+          4100.0,
+          -533.3333333333334
+        ]
+      ],
+      "height_m": 0.1,
+      "step_m": 0.015
+    },
+    "hover": {
+      "pixel": [
+        219.0,
+        329.0
+      ],
+      "radius_px": 123.0,
+      "height_m": 0.08,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "jacobian": [
+        [
+          -693.3333333333334,
+          -4613.333333333334
+        ],
+        [
+          3866.666666666667,
+          -480.00000000000006
+        ]
+      ],
+      "step_m": 0.015
+    }
+  },
+  "poses": {
+    "ball_high": {
+      "shoulder_pan": 1797,
+      "shoulder_lift": 1195,
+      "elbow_flex": 2517,
+      "wrist_flex": 2508,
+      "wrist_roll": 2046,
+      "gripper": 2810
+    },
+    "carry": {
+      "shoulder_pan": 1874,
+      "shoulder_lift": 1196,
+      "elbow_flex": 2505,
+      "wrist_flex": 2508,
+      "wrist_roll": 2045,
+      "gripper": 2409
+    },
+    "cup": {
+      "shoulder_pan": 2046,
+      "shoulder_lift": 1195,
+      "elbow_flex": 2509,
+      "wrist_flex": 2508,
+      "wrist_roll": 2046,
+      "gripper": 2409
+    }
+  },
+  "cup_views": {
+    "carry": {
+      "center_px": [
+        229.658,
+        250.893
+      ],
+      "axes_px": [
+        165.66,
+        267.463
+      ],
+      "angle_deg": 104.094
+    },
+    "cup": {
+      "center_px": [
+        492.444,
+        271.064
+      ],
+      "axes_px": [
+        172.917,
+        271.196
+      ],
+      "angle_deg": 91.484
+    }
+  },
+  "pickup_seed_xy_m": [
+    0.08268253595180432,
+    -0.22999602782078202
+  ],
+  "cup_view_joints": {
+    "cup": {
+      "shoulder_pan": 2044,
+      "shoulder_lift": 1198,
+      "elbow_flex": 2512,
+      "wrist_flex": 2507,
+      "wrist_roll": 2045,
+      "gripper": 2434
+    },
+    "carry": {
+      "shoulder_pan": 1875,
+      "shoulder_lift": 1198,
+      "elbow_flex": 2509,
+      "wrist_flex": 2507,
+      "wrist_roll": 2045,
+      "gripper": 2434
+    }
+  }
+}
