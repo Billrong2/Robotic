@@ -218,8 +218,8 @@ class VisionPipelineTests(unittest.TestCase):
         bus = BallBus(sd.PAN_AXIS + 0.19 * sd.radial(0.0), start=start)
         opened = []
 
-        def camera_factory(index, width, height, color, debug_dir=None):
-            opened.append((index, width, height, color))
+        def camera_factory(index, width, height, color, debug_dir=None, *, cup_color):
+            opened.append((index, width, height, color, cup_color))
             return FakeCamera(bus)
 
         saved = sd.Camera
@@ -229,7 +229,7 @@ class VisionPipelineTests(unittest.TestCase):
         finally:
             sd.Camera = saved
         self.assertEqual(opened, [(self.vision['camera'], self.vision['width'], self.vision['height'],
-                                   self.vision['color'])])
+                                   self.vision['color'], 'red')])
         self.assertEqual(code, 0)
 
     def test_cup_calibration_then_direction_and_distance(self):
